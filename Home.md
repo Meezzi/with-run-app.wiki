@@ -4,13 +4,6 @@
 
 <br>
 
-## 📚 문서 목록
-
-- [코딩 & 네이밍 컨벤션](Coding-Conventions)
-- [회의록 & 진행 현황](Meeting-Notes)
-
-<br>
-
 ## 📝 프로젝트 소개
 
 **withRun**은 친구들과 함께 러닝을 즐기고,  
@@ -20,6 +13,13 @@
 - 러닝 결과 (거리, 시간, 칼로리 등) 저장
 - Google 로그인, 다크 모드 지원
 - Riverpod 상태 관리 사용
+
+<br>
+
+## 📚 문서 목록
+
+- [코딩 & 네이밍 컨벤션](Coding-Conventions)
+- [회의록 & 진행 현황](Meeting-Notes)
 
 <br>
 
