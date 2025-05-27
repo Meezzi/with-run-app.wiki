@@ -7,7 +7,7 @@
 | 25.05.15 (목) | 폴더 구조 정리 |
 | 25.05.21 (수) | 폴더 구조 정리 완성 |
 | 25.05.22 (목) | 리팩토링 역할 분담 |
-| 25.05.23 (금) | 지도 API 비교, [기능 명세서 작성](https://www.notion.so/1ff4e303a40980d1b5d1f744f0054a7f?pvs=4) |
+| 25.05.26 (월) | 지도 API 비교, [기능 명세서 작성](https://www.notion.so/1ff4e303a40980d1b5d1f744f0054a7f?pvs=4) |
 | 25.05.27 (화) | 네이버지도 API 키 발급, [클래스 다이어그램 작성](https://www.figma.com/design/iMYRIEvhnKpQA22IKCcTt8/3%EC%A1%B0?node-id=411-13025&t=kY8J8E9ZQvUV749o-1) |
 
 
